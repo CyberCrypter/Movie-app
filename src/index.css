@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* primary - #1F1E24 */
+/* secondary - #6556CD */
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-thumb{
+  background: #9595ce;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+  background: #6363ef;
+  border-radius: 10px;
+}
